@@ -66,7 +66,7 @@ float b2Timer::GetMilliseconds() const
 	return ms;
 }
 
-#elif defined(__linux__) || defined (__APPLE__)
+#elif (defined(__linux__) && !defined(__ANDROID__)) || defined (__APPLE__)
 
 #include <sys/time.h>
 
